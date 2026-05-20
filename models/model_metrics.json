@@ -1,0 +1,57 @@
+{
+  "target_definition": "critical_outcome = amputation OR loss_of_eye OR hospitalized >= 2",
+  "features": [
+    "state",
+    "naics_sector",
+    "month",
+    "eventtitle",
+    "sourcetitle",
+    "secondary_source_title",
+    "federalstate"
+  ],
+  "model": "LogisticRegression(class_weight='balanced')",
+  "rows": 103750,
+  "positive_rate": 0.27014939759036144,
+  "accuracy": 0.8591807228915662,
+  "precision": 0.686752017812413,
+  "recall": 0.8803068141277203,
+  "f1": 0.7715759849906192,
+  "roc_auc": 0.9227752145228143,
+  "confusion_matrix": [
+    [
+      12893,
+      2251
+    ],
+    [
+      671,
+      4935
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9505308168681805,
+      "recall": 0.8513602746962493,
+      "f1-score": 0.89821652501045,
+      "support": 15144.0
+    },
+    "1": {
+      "precision": 0.686752017812413,
+      "recall": 0.8803068141277203,
+      "f1-score": 0.7715759849906192,
+      "support": 5606.0
+    },
+    "accuracy": 0.8591807228915662,
+    "macro avg": {
+      "precision": 0.8186414173402967,
+      "recall": 0.8658335444119848,
+      "f1-score": 0.8348962550005345,
+      "support": 20750.0
+    },
+    "weighted avg": {
+      "precision": 0.879266048313644,
+      "recall": 0.8591807228915662,
+      "f1-score": 0.8640022181501525,
+      "support": 20750.0
+    }
+  }
+}
