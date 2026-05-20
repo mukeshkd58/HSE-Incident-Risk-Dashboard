@@ -248,5 +248,4 @@ This project converts raw HSE incident records into a dashboard that can help sa
 
 **Mukesh Kumar**  
 HSE + Data Science Portfolio Project  
-GitHub: `https://github.com/YOUR_USERNAME`  
-LinkedIn: `https://www.linkedin.com/in/YOUR_LINKEDIN/`
+GitHub: `https://github.com/mukeshkd58`  
